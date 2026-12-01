@@ -1,7 +1,7 @@
 {
   "accounts": {
-    "7ffcafc88f0b6b0c": {
-      "ip": "127.0.0.1",
+    "test-account": {
+      "ip": "000.000.000.000",
       "record": 277,
       "banned": true,
       "ban_reason": "impossible jump (+10)",
