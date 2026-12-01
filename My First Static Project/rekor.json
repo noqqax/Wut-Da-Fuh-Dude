@@ -1,11 +1,3 @@
 {
-  "accounts": {
-    "test-account": {
-      "ip": "000.000.000.000",
-      "record": 277,
-      "banned": true,
-      "ban_reason": "impossible jump (+10)",
-      "last_save": 1796136458.772789
-    }
-  }
+  "accounts": {}
 }
