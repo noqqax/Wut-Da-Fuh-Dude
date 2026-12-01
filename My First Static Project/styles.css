@@ -1,0 +1,98 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.top-bar {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px 20px;
+    background-color: gray;
+    color: white;
+}
+
+.top-bar h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: normal;
+    text-align: center;
+}
+
+.account-info {
+    color: #aaa;
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 0 0;
+    font-family: monospace;
+}
+
+.buton-alani {
+    margin: auto;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+#resetButton {
+    background: #884444;
+    font-size: 18px;
+    padding: 15px 25px;
+}
+
+#resetButton:hover {
+    background: #aa5555;
+}
+
+button {
+    background: gray;
+    color: white;
+    padding: 20px 40px;
+    font-size: 24px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #333344;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.ban-screen {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    animation: banFlash 0.6s infinite alternate;
+}
+
+.ban-screen.active {
+    display: flex;
+}
+
+.ban-screen h1 {
+    color: #ff2222;
+    font-size: 8vw;
+    font-weight: 900;
+    text-align: center;
+    letter-spacing: 2px;
+    text-shadow: 0 0 20px #ff0000;
+    margin: 0;
+    padding: 20px;
+}
+
+@keyframes banFlash {
+    from { background: #000; }
+    to   { background: #220000; }
+}
